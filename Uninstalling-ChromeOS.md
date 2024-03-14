@@ -5,12 +5,10 @@ Since we can not boot up a other operating system, I've decided to find a workar
 3. A chromebook.
 4. A operating system ISO. We recommend a Linux operating system.
 5. Developer mode enabled.
+6. A screwdriver.
 # Section I - Obtain a ISO
-## Compatible Distributions
-* Arch Linux
-* Fedora 35
-* Ubuntu 18.04
-## Incompatible Distributions
-## Unchecked Distros
-* Ubuntu 23.10
-* Hannah Montana Linux
+You can easily obtain an ISO by going to the operating system's site and downloading it.
+# Section II - Enabling Developer Mode
+Self-explanatory. Look forward to here: https://www.makeuseof.com/how-to-turn-on-developer-mode-on-chromebook/
+# Section III - Unscrewing the Shell
+First, unscrew the eight screws on the back.
