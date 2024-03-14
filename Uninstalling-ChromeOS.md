@@ -7,5 +7,7 @@ Since we can not boot up a other operating system, I've decided to find a workar
 5. Developer mode enabled.
 # Section I - Obtain a ISO
 ## Compatible Distributions
+* Arch Linux
 ## Incompatible Distributions
+* Ubuntu 23.10
 ## Unchecked Distros
