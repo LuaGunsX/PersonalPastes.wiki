@@ -9,6 +9,7 @@ Since we can not boot up a other operating system, I've decided to find a workar
 ## Compatible Distributions
 * Arch Linux
 * Fedora 35
+* Ubuntu 18.04
 ## Incompatible Distributions
 ## Unchecked Distros
 * Ubuntu 23.10
